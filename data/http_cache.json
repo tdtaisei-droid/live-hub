@@ -146,11 +146,11 @@
 },
 "https://www.creativeman.co.jp/event/": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 08:29:03 GMT"
+"last_modified": "Thu, 03 Dec 2026 08:23:21 GMT"
 },
 "https://www.creativeman.co.jp/news/": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 08:27:44 GMT"
+"last_modified": "Thu, 03 Dec 2026 08:42:09 GMT"
 },
 "https://vintage-rock.com/live/": {
 "etag": null,
@@ -334,7 +334,7 @@
 },
 "https://www.amuse.co.jp/about/stage/": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 23:22:21 GMT"
+"last_modified": "Thu, 03 Dec 2026 23:12:51 GMT"
 },
 "https://starto.jp/s/p/media/list?ima=2647": {
 "etag": null,
@@ -353,8 +353,8 @@
 "last_modified": null
 },
 "https://helloproject.com/schedule/": {
-"etag": "\"155906ba391d643d463687fd3e729651\"",
-"last_modified": "Wed, 02 Dec 2026 23:20:13 GMT"
+"etag": "\"8f3eb5fe6125e3d5610106fb41ed557b\"",
+"last_modified": "Thu, 03 Dec 2026 23:10:14 GMT"
 },
 "https://helloproject.com/event/9ef219df9409c04f059e39b331add3e7dd4a71477cad8af9f44e72900e315189/": {
 "etag": "\"cc6d5ce8ae7ee0655a0d8c1433b7fa64\"",
@@ -381,8 +381,8 @@
 "last_modified": "Wed, 28 Oct 2026 14:39:03 GMT"
 },
 "https://haiyuza.net/feed/": {
-"etag": "W/\"4fcf24315e9bec576b5770eadc41fa92\"",
-"last_modified": "Mon, 30 Nov 2026 15:04:21 GMT"
+"etag": "W/\"47aae061c92a8ee1eb35b409ad380116\"",
+"last_modified": "Thu, 03 Dec 2026 08:54:38 GMT"
 },
 "https://www.bungakuza.com/information/index.html": {
 "etag": "\"4967-65a679db4520e-gzip\"",
@@ -478,7 +478,7 @@
 },
 "https://www.tv-tokyo.co.jp/event/": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 23:27:24 GMT"
+"last_modified": "Thu, 03 Dec 2026 23:19:19 GMT"
 },
 "https://www.fujitv.co.jp/events/": {
 "etag": null,
@@ -497,7 +497,7 @@
 "last_modified": "Wed, 02 Dec 2026 02:26:26 GMT"
 },
 "https://www.htb.co.jp/event/": {
-"etag": "\"5ece3258f2cd9b974f447070fdeb87a033425b3d\"",
+"etag": "\"61360ba01ff1b5d9518223f61258d794dd20c611\"",
 "last_modified": null
 },
 "https://www.uhb.jp/event/": {
@@ -561,8 +561,8 @@
 "last_modified": null
 },
 "https://www.sakuranbo.co.jp/event/": {
-"etag": "W/\"6b0f9fe2-132a3\"",
-"last_modified": "Wed, 02 Dec 2026 04:34:42 GMT"
+"etag": "W/\"6b10c577-132c9\"",
+"last_modified": "Thu, 03 Dec 2026 01:27:19 GMT"
 },
 "https://www.fukushima-tv.co.jp/event/": {
 "etag": null,
@@ -626,7 +626,7 @@
 },
 "https://www.fukui-tv.co.jp/event.html": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 23:33:03 GMT"
+"last_modified": "Thu, 03 Dec 2026 23:25:08 GMT"
 },
 "https://www.uty.co.jp/event/": {
 "etag": null,
@@ -686,7 +686,7 @@
 },
 "https://www.tv-osaka.co.jp/ip4/event/": {
 "etag": null,
-"last_modified": "Tue, 01 Dec 2026 03:15:04 GMT"
+"last_modified": "Thu, 03 Dec 2026 02:55:00 GMT"
 },
 "https://www.sun-tv.co.jp/event/": {
 "etag": null,
@@ -713,12 +713,12 @@
 "last_modified": null
 },
 "https://www.bss.jp/event/": {
-"etag": "\"ff3ca0890ba276336f1aac8ca1a22144\"",
-"last_modified": "Wed, 02 Dec 2026 15:05:02 GMT"
+"etag": "\"fddd20ef241c9339ceb30725aac12262\"",
+"last_modified": "Thu, 03 Dec 2026 15:05:02 GMT"
 },
 "https://www.nkt-tv.co.jp/event/": {
-"etag": "\"c5f06625a7b98b22d1d90955094f4e7c\"",
-"last_modified": "Wed, 02 Dec 2026 15:05:10 GMT"
+"etag": "\"03bb204123d2557e682baf6da1467357\"",
+"last_modified": "Thu, 03 Dec 2026 15:05:11 GMT"
 },
 "https://tsk-tv.com/event/": {
 "etag": null,
@@ -733,8 +733,8 @@
 "last_modified": null
 },
 "https://www.ohk.co.jp/event/": {
-"etag": "W/\"4d8d164d11a8f0de4701eeb5e15df876\"",
-"last_modified": "Wed, 02 Dec 2026 15:14:06 GMT"
+"etag": "W/\"346c36e416e4b5e3bb05178ac1b70387\"",
+"last_modified": "Thu, 03 Dec 2026 15:13:48 GMT"
 },
 "https://www.ksb.co.jp/event/": {
 "etag": null,
@@ -809,11 +809,11 @@
 "last_modified": null
 },
 "https://www.ktn.co.jp/event/": {
-"etag": "\"39f5-6617c509d04e8\"",
-"last_modified": "Mon, 30 Nov 2026 11:00:16 GMT"
+"etag": "\"39f5-661b22dcd6d9a\"",
+"last_modified": "Thu, 03 Dec 2026 03:16:00 GMT"
 },
 "https://www.ncctv.co.jp/events": {
-"etag": "\"3i0rmt3xgx270o\"",
+"etag": "\"ybw2ku74f6270o\"",
 "last_modified": null
 },
 "https://rkk.jp/event/": {
@@ -833,8 +833,8 @@
 "last_modified": null
 },
 "https://www.umk.co.jp/event/": {
-"etag": "\"4de0-6619f4b2bb711\"",
-"last_modified": "Wed, 02 Dec 2026 04:44:09 GMT"
+"etag": "\"4de0-661b0b1644d0e\"",
+"last_modified": "Thu, 03 Dec 2026 01:29:38 GMT"
 },
 "https://www.kts-tv.co.jp/event/": {
 "etag": null,
@@ -874,11 +874,11 @@
 },
 "https://www.nack5.co.jp/air-schedule/": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 23:42:53 GMT"
+"last_modified": "Thu, 03 Dec 2026 23:35:19 GMT"
 },
 "https://www.nack5.co.jp/event/": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 23:42:57 GMT"
+"last_modified": "Thu, 03 Dec 2026 23:35:23 GMT"
 },
 "https://www.1242.com/calendar/2027/": {
 "etag": "W/\"4539-65e6a83e10350\"",
@@ -898,11 +898,11 @@
 },
 "https://fm-kyoto.jp/event": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 08:00:17 GMT"
+"last_modified": "Thu, 03 Dec 2026 08:06:21 GMT"
 },
 "https://fmfukuoka.co.jp/guest/": {
-"etag": "\"25f7-661af296c8bb0-gzip\"",
-"last_modified": "Wed, 02 Dec 2026 23:40:02 GMT"
+"etag": "\"3bd5-661c335622431-gzip\"",
+"last_modified": "Thu, 03 Dec 2026 23:35:02 GMT"
 },
 "https://fmfukuoka.co.jp/live/": {
 "etag": null,
@@ -1049,12 +1049,12 @@
 "last_modified": null
 },
 "https://sunshine-theatre.co.jp/lineup/": {
-"etag": "\"1074-66173aebcb540\"",
-"last_modified": "Mon, 30 Nov 2026 00:42:21 GMT"
+"etag": "\"162e-661c250b73e80\"",
+"last_modified": "Thu, 03 Dec 2026 22:31:06 GMT"
 },
 "https://www.gingeki.jp/feed": {
-"etag": "W/\"824fb1d4bc21dd4db983c76422ba221a\"",
-"last_modified": "Mon, 30 Nov 2026 09:07:57 GMT"
+"etag": "W/\"f1d0aef819e7b4fb804deedfa0877a61\"",
+"last_modified": "Thu, 03 Dec 2026 09:12:05 GMT"
 },
 "https://www.sankeihallbreeze.com/schedule/": {
 "etag": null,
@@ -1073,8 +1073,8 @@
 "last_modified": null
 },
 "https://www.hanjotei.jp/feed/": {
-"etag": "W/\"37993f1538272c3f93d48cc9e2fd4d8e\"",
-"last_modified": "Mon, 30 Nov 2026 22:36:29 GMT"
+"etag": "W/\"04ee3a2d5289c1055df5f22b51e86d43\"",
+"last_modified": "Thu, 03 Dec 2026 23:10:15 GMT"
 },
 "https://starto.jp/s/p/media/list?ima=2429": {
 "etag": null,
@@ -1109,8 +1109,8 @@
 "last_modified": null
 },
 "https://www.stv.jp/event/index.html": {
-"etag": "W/\"009284ccddc044f764de90e50158f63e\"",
-"last_modified": "Tue, 01 Dec 2026 02:32:03 GMT"
+"etag": "W/\"1f37eebece4524ee6852f91ed69693e7\"",
+"last_modified": "Thu, 03 Dec 2026 15:00:26 GMT"
 },
 "https://www.mmt-tv.co.jp/event/articles/2ask5c0ws3xh1v36.html": {
 "etag": "W/\"cd95da0b8da4c463fd3f0c4c0d5605c2\"",
@@ -1289,8 +1289,8 @@
 "last_modified": null
 },
 "https://yokohama-minatomiraihall.jp/concert": {
-"etag": "W/\"09469df8d2dce1f5a70479ded8c18235\"",
-"last_modified": "Thu, 26 Nov 2026 15:17:51 GMT"
+"etag": "W/\"ec7dcf48ce3ee2123e08ac2ef30e9fbb\"",
+"last_modified": "Thu, 03 Dec 2026 15:17:20 GMT"
 },
 "https://yokohama-minatomiraihall.jp/concert/calendar.html": {
 "etag": "W/\"6f2919dddb48b2c18d925ca965a041f3\"",
@@ -1305,8 +1305,8 @@
 "last_modified": null
 },
 "https://www.nara100.com/event/pickup.html": {
-"etag": "\"29f5-6612264ab6380\"",
-"last_modified": "Wed, 25 Nov 2026 23:43:26 GMT"
+"etag": "\"28e0-6619d19455d80\"",
+"last_modified": "Wed, 02 Dec 2026 02:07:02 GMT"
 },
 "https://www.brickhall.jp/event/?Facility=1": {
 "etag": null,
@@ -1889,8 +1889,8 @@
 "last_modified": "Thu, 26 Nov 2026 15:50:27 GMT"
 },
 "https://www.stardust.co.jp/feed/": {
-"etag": "\"0a9f4727fc0a6afa7177884be84d56da\"",
-"last_modified": "Wed, 02 Dec 2026 21:02:04 GMT"
+"etag": "\"37a408276ae8af85f430c5983b60793d\"",
+"last_modified": "Thu, 03 Dec 2026 23:01:03 GMT"
 },
 "https://mrsgreenapple.com/redirect/events/cmn-letter_box?service_type_id=1": {
 "etag": null,
@@ -1958,7 +1958,7 @@
 },
 "https://fma.co.jp/f/event/?id=HIFrm9Lv": {
 "etag": null,
-"last_modified": null
+"last_modified": "Tue, 24 Nov 2026 04:23:35 GMT"
 },
 "https://www.sapporo-shiminhall.org/event/?ymd=2026/12/02": {
 "etag": null,
@@ -1986,10 +1986,38 @@
 },
 "https://starto.jp/s/p/live/10632": {
 "etag": null,
-"last_modified": "Wed, 02 Dec 2026 23:22:00 GMT"
+"last_modified": "Thu, 03 Dec 2026 23:13:00 GMT"
 },
 "https://helloproject.com/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/": {
-"etag": "\"9bdf543c38f5cd43a54d8f7d6bc2002e\"",
-"last_modified": "Thu, 26 Nov 2026 15:50:28 GMT"
+"etag": "\"97f204172367e48a29192065a533e47f\"",
+"last_modified": "Thu, 03 Dec 2026 07:20:13 GMT"
+},
+"https://www.sendai-sunplaza.com/comments/feed/": {
+"etag": "\"f4f0ca749594d2987f3614e0ffcc0578\"",
+"last_modified": "Mon, 30 Nov 2026 04:32:58 GMT"
+},
+"https://shibuya-o.com/crest/schedule/o-crest-pre-regretgirl-x-gum-9/": {
+"etag": null,
+"last_modified": null
+},
+"https://www.sma.co.jp/s/sma/live?ima=0000&type=item&dy=202612": {
+"etag": null,
+"last_modified": "Wed, 02 Dec 2026 23:12:40 GMT"
+},
+"https://starto.jp/s/p/media/list?ima=1244": {
+"etag": null,
+"last_modified": "Thu, 03 Dec 2026 23:12:00 GMT"
+},
+"https://www.uhb.jp/event/detail/?eventid=1158": {
+"etag": null,
+"last_modified": null
+},
+"https://www.tv-wakayama.co.jp/event/koishite-inami/": {
+"etag": null,
+"last_modified": null
+},
+"https://kbc.co.jp/event/tetsukonoheyaten/": {
+"etag": null,
+"last_modified": null
 }
 }
